@@ -1,0 +1,8 @@
+easyocr==1.7.2
+opencv-python
+numpy
+pandas
+pydantic
+python-dotenv
+rapidfuzz
+ultralytics

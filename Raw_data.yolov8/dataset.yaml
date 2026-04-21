@@ -1,0 +1,10 @@
+# YOLOv8 dataset config for Ultralytics (train/val/test under this folder).
+# Paths are relative to this file's directory (Raw_data.yolov8).
+train: Train/images
+val: Valid/images
+test: Test/images
+
+nc: 2
+names:
+  - imo
+  - ship
